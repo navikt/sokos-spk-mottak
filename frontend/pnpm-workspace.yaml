@@ -2,7 +2,8 @@
 # Settings apply ONLY to the root install (`pnpm install` at repo root).
 # Server-specific overrides live in server/pnpm-workspace.yaml and are NOT inherited.
 
-overrides: {}
+overrides:
+  react-router: 8.5.1
 engineStrict: true
 saveExact: true
 ignoreScripts: true

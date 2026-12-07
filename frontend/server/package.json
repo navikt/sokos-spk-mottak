@@ -12,7 +12,7 @@
 	"author": "navikt",
 	"license": "MIT",
 	"dependencies": {
-		"@navikt/oasis": "4.2.2",
+		"@navikt/oasis": "4.2.3",
 		"@opentelemetry/api": "1.10.0",
 		"@prometheus-io/client": "0.16.1",
 		"express": "5.3.0",
@@ -26,8 +26,8 @@
 		"typescript": "7.0.2"
 	},
 	"engines": {
-		"pnpm": ">=11.27.0",
+		"pnpm": ">=11.29.0",
 		"node": ">=24.14.1"
 	},
-	"packageManager": "pnpm@11.27.0+sha512.ad12821463bb143295f1fa3ecde77a6b9b97a7990386da800ff57bffc3964dc64b7b1c7559d5dbe5c337aea659ed9c8937d4370bd198ca2009bc6fa0249808e7"
+	"packageManager": "pnpm@11.29.0+sha512.d913f9b37cd5fe6780052e809774edabb7bdcf69a6e6d9b8fd3b38bc052fa8a7d891b6c201a38fb504a07ffce2e5e8c262ef54fb8f57db62f22d353a30bc8a96"
 }
