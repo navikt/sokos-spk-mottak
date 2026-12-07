@@ -22,7 +22,7 @@ jobs:
     permissions:
       contents: read
       id-token: write
-    uses: navikt/beregningsplattform-gha-workflows/.github/workflows/unleash-deploy.yaml@3242be8cc9cf04f8d65648d1280b7141c3ce781d # ratchet:navikt/beregningsplattform-gha-workflows/.github/workflows/unleash-deploy.yaml@main
+    uses: navikt/beregningsplattform-gha-workflows/.github/workflows/unleash-deploy.yaml@b93b3dfb4dff39c118a452e41b54be8f08fcf5bf # ratchet:navikt/beregningsplattform-gha-workflows/.github/workflows/unleash-deploy.yaml@main
     with:
       cluster: dev-fss
       resource: backend/.nais/dev/unleash-q1.yaml
@@ -33,7 +33,7 @@ jobs:
     permissions:
       contents: read
       id-token: write
-    uses: navikt/beregningsplattform-gha-workflows/.github/workflows/unleash-deploy.yaml@3242be8cc9cf04f8d65648d1280b7141c3ce781d # ratchet:navikt/beregningsplattform-gha-workflows/.github/workflows/unleash-deploy.yaml@main
+    uses: navikt/beregningsplattform-gha-workflows/.github/workflows/unleash-deploy.yaml@b93b3dfb4dff39c118a452e41b54be8f08fcf5bf # ratchet:navikt/beregningsplattform-gha-workflows/.github/workflows/unleash-deploy.yaml@main
     with:
       cluster: prod-fss
       resource: backend/.nais/prod/unleash-prod.yaml

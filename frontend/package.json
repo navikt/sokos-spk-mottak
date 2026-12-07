@@ -17,9 +17,9 @@
 	},
 	"dependencies": {
 		"@nais/apm": "0.7.3",
-		"@navikt/aksel-icons": "8.22.1",
-		"@navikt/ds-css": "8.22.1",
-		"@navikt/ds-react": "8.22.1",
+		"@navikt/aksel-icons": "8.23.1",
+		"@navikt/ds-css": "8.23.1",
+		"@navikt/ds-react": "8.23.1",
 		"axios": "1.21.1",
 		"dayjs": "1.11.23",
 		"react": "19.3.1",
@@ -29,15 +29,15 @@
 		"zustand": "5.1.0"
 	},
 	"devDependencies": {
-		"@biomejs/biome": "2.6.7",
-		"@navikt/aksel-stylelint": "8.22.1",
+		"@biomejs/biome": "2.6.8",
+		"@navikt/aksel-stylelint": "8.23.1",
 		"@types/node": "26.6.6",
 		"@types/react": "19.3.0",
 		"@types/react-dom": "19.3.0",
 		"@vitejs/plugin-react": "6.3.0",
 		"husky": "9.1.7",
-		"lint-staged": "17.6.0",
-		"msw": "3.0.5",
+		"lint-staged": "17.6.2",
+		"msw": "3.0.7",
 		"stylelint": "17.16.0",
 		"stylelint-config-standard": "40.0.0",
 		"typescript": "7.0.2",
@@ -63,8 +63,8 @@
 		"*.css": "stylelint --fix"
 	},
 	"engines": {
-		"pnpm": ">=11.27.0",
+		"pnpm": ">=11.29.0",
 		"node": ">=24.14.1"
 	},
-	"packageManager": "pnpm@11.27.0+sha512.ad12821463bb143295f1fa3ecde77a6b9b97a7990386da800ff57bffc3964dc64b7b1c7559d5dbe5c337aea659ed9c8937d4370bd198ca2009bc6fa0249808e7"
+	"packageManager": "pnpm@11.29.0+sha512.d913f9b37cd5fe6780052e809774edabb7bdcf69a6e6d9b8fd3b38bc052fa8a7d891b6c201a38fb504a07ffce2e5e8c262ef54fb8f57db62f22d353a30bc8a96"
 }
