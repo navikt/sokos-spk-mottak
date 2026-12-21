@@ -40,7 +40,7 @@ repositories {
 }
 
 val ktorVersion = "3.6.1"
-val jschVersion = "2.28.8"
+val jschVersion = "2.28.9"
 val logbackVersion = "1.6.8"
 val logstashVersion = "9.0"
 val micrometerVersion = "1.18.0"
@@ -51,23 +51,23 @@ val wiremockVersion = "3.13.2"
 val kotlinxSerializationVersion = "1.13.0"
 val kotlinxDatetimeVersion = "0.8.0-0.6.x-compat"
 val mockOAuth2ServerVersion = "7.0.1"
-val mockkVersion = "1.14.12"
+val mockkVersion = "1.14.13"
 val hikariVersion = "7.1.0"
 val db2JccVersion = "12.1.5.0"
 val kotliqueryVersion = "2.1.2"
 val testcontainersVersion = "1.21.4"
 val h2Version = "2.5.252"
-val flywayVersion = "13.13.0"
+val flywayVersion = "13.14.0"
 val postgresVersion = "42.7.15"
-val dbSchedulerVersion = "17.2.0"
+val dbSchedulerVersion = "17.3.0"
 val vaultVersion = "1.4.1"
 val tjenestespesifikasjonVersion = "1.0_20260926225036_7c46943"
 val ibmmqVersion = "10.0.1.0"
 val activemqVersion = "2.57.0"
-val graphqlClientVersion = "11.0.0"
-val jaxbVersion = "4.0.9"
-val opentelemetryVersion = "1.68.0"
-val unleashedVersion = "12.3.2"
+val graphqlClientVersion = "11.1.0"
+val jaxbVersion = "4.0.10"
+val opentelemetryVersion = "1.69.0"
+val unleashedVersion = "12.3.3"
 
 dependencies {
 
@@ -151,7 +151,7 @@ dependencies {
     testImplementation("org.wiremock:wiremock:$wiremockVersion")
 
     // Sårbarheter
-    implementation(platform("io.netty:netty-bom:4.2.21.Final")) {
+    implementation(platform("io.netty:netty-bom:4.2.22.Final")) {
         because("Align Netty modules on the latest stable patch release")
     }
 
@@ -160,11 +160,11 @@ dependencies {
             because("GHSA-xxph-c9ww-hj94 affects Guava versions before 33.7.2")
         }
         listOf("implementation", "graphqlClient", "graphqlGraalVM", "graphqlSDL").forEach { configuration ->
-            add(configuration, "tools.jackson.core:jackson-databind:3.3.0") {
+            add(configuration, "tools.jackson.core:jackson-databind:3.3.1") {
                 because("Multiple versions of jackson-databind has vulnerable dependencies. Affected version >= 3.2.0, <= 3.2.2")
             }
         }
-        implementation("com.fasterxml.jackson.core:jackson-databind:2.23.0") {
+        implementation("com.fasterxml.jackson.core:jackson-databind:2.23.1") {
             because("Multiple versions of jackson-databind has vulnerable dependencies. Affected version >= 2.22.0, < 2.22.2")
         }
     }
